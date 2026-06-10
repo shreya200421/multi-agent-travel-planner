@@ -1,0 +1,41 @@
+[
+    {"city":"Goa","day":"Monday","temperature":"31°C","condition":"Sunny"},
+    {"city":"Goa","day":"Tuesday","temperature":"29°C","condition":"Partly Cloudy"},
+    {"city":"Goa","day":"Wednesday","temperature":"28°C","condition":"Rainy"},
+    {"city":"Goa","day":"Thursday","temperature":"30°C","condition":"Windy"},
+    {"city":"Goa","day":"Friday","temperature":"32°C","condition":"Humid"},
+    {"city":"Goa","day":"Saturday","temperature":"27°C","condition":"Thunderstorm"},
+    {"city":"Goa","day":"Sunday","temperature":"29°C","condition":"Cloudy"},
+
+    {"city":"Delhi","day":"Monday","temperature":"38°C","condition":"Sunny"},
+    {"city":"Delhi","day":"Tuesday","temperature":"36°C","condition":"Partly Cloudy"},
+    {"city":"Delhi","day":"Wednesday","temperature":"35°C","condition":"Hazy"},
+    {"city":"Delhi","day":"Thursday","temperature":"39°C","condition":"Heatwave"},
+    {"city":"Delhi","day":"Friday","temperature":"34°C","condition":"Cloudy"},
+    {"city":"Delhi","day":"Saturday","temperature":"33°C","condition":"Rainy"},
+    {"city":"Delhi","day":"Sunday","temperature":"32°C","condition":"Thunderstorm"},
+
+    {"city":"Mumbai","day":"Monday","temperature":"32°C","condition":"Humid"},
+    {"city":"Mumbai","day":"Tuesday","temperature":"30°C","condition":"Rainy"},
+    {"city":"Mumbai","day":"Wednesday","temperature":"29°C","condition":"Heavy Rain"},
+    {"city":"Mumbai","day":"Thursday","temperature":"31°C","condition":"Cloudy"},
+    {"city":"Mumbai","day":"Friday","temperature":"30°C","condition":"Windy"},
+    {"city":"Mumbai","day":"Saturday","temperature":"29°C","condition":"Thunderstorm"},
+    {"city":"Mumbai","day":"Sunday","temperature":"31°C","condition":"Partly Cloudy"},
+
+    {"city":"Jaipur","day":"Monday","temperature":"37°C","condition":"Sunny"},
+    {"city":"Jaipur","day":"Tuesday","temperature":"35°C","condition":"Hot"},
+    {"city":"Jaipur","day":"Wednesday","temperature":"34°C","condition":"Hazy"},
+    {"city":"Jaipur","day":"Thursday","temperature":"33°C","condition":"Windy"},
+    {"city":"Jaipur","day":"Friday","temperature":"32°C","condition":"Cloudy"},
+    {"city":"Jaipur","day":"Saturday","temperature":"31°C","condition":"Rainy"},
+    {"city":"Jaipur","day":"Sunday","temperature":"30°C","condition":"Partly Cloudy"},
+
+    {"city":"Manali","day":"Monday","temperature":"12°C","condition":"Foggy"},
+    {"city":"Manali","day":"Tuesday","temperature":"10°C","condition":"Snowy"},
+    {"city":"Manali","day":"Wednesday","temperature":"9°C","condition":"Light Snow"},
+    {"city":"Manali","day":"Thursday","temperature":"11°C","condition":"Cloudy"},
+    {"city":"Manali","day":"Friday","temperature":"13°C","condition":"Sunny"},
+    {"city":"Manali","day":"Saturday","temperature":"8°C","condition":"Heavy Snow"},
+    {"city":"Manali","day":"Sunday","temperature":"10°C","condition":"Mist"}
+]

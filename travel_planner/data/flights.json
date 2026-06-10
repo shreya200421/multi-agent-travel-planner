@@ -1,0 +1,25 @@
+[
+    {"source":"Delhi","destination":"Goa","airline":"IndiGo","departure":"06:00","arrival":"08:20","duration":"2h 20m","price":6200},
+    {"source":"Delhi","destination":"Goa","airline":"Air India","departure":"07:15","arrival":"09:45","duration":"2h 30m","price":7100},
+    {"source":"Delhi","destination":"Goa","airline":"Vistara","departure":"08:00","arrival":"10:15","duration":"2h 15m","price":7600},
+    {"source":"Delhi","destination":"Goa","airline":"Akasa Air","departure":"09:30","arrival":"11:55","duration":"2h 25m","price":5900},
+    {"source":"Delhi","destination":"Goa","airline":"SpiceJet","departure":"10:00","arrival":"12:40","duration":"2h 40m","price":5400},
+
+    {"source":"Delhi","destination":"Mumbai","airline":"IndiGo","departure":"06:30","arrival":"08:40","duration":"2h 10m","price":4800},
+    {"source":"Delhi","destination":"Mumbai","airline":"Air India","departure":"09:00","arrival":"11:20","duration":"2h 20m","price":5300},
+    {"source":"Delhi","destination":"Mumbai","airline":"Vistara","departure":"12:15","arrival":"14:20","duration":"2h 05m","price":6100},
+    {"source":"Delhi","destination":"Mumbai","airline":"Akasa Air","departure":"15:00","arrival":"17:10","duration":"2h 10m","price":4500},
+    {"source":"Delhi","destination":"Mumbai","airline":"SpiceJet","departure":"18:00","arrival":"20:25","duration":"2h 25m","price":4200},
+
+    {"source":"Mumbai","destination":"Goa","airline":"IndiGo","departure":"07:00","arrival":"08:15","duration":"1h 15m","price":3200},
+    {"source":"Mumbai","destination":"Goa","airline":"Air India","departure":"09:00","arrival":"10:25","duration":"1h 25m","price":3900},
+    {"source":"Mumbai","destination":"Goa","airline":"Akasa Air","departure":"11:30","arrival":"12:45","duration":"1h 15m","price":2800},
+    {"source":"Mumbai","destination":"Goa","airline":"Vistara","departure":"14:00","arrival":"15:20","duration":"1h 20m","price":4200},
+    {"source":"Mumbai","destination":"Goa","airline":"SpiceJet","departure":"18:30","arrival":"19:55","duration":"1h 25m","price":3000},
+
+    {"source":"Bangalore","destination":"Goa","airline":"IndiGo","departure":"06:45","arrival":"08:05","duration":"1h 20m","price":3500},
+    {"source":"Bangalore","destination":"Goa","airline":"Air India","departure":"09:30","arrival":"10:55","duration":"1h 25m","price":4100},
+    {"source":"Bangalore","destination":"Goa","airline":"Akasa Air","departure":"13:00","arrival":"14:20","duration":"1h 20m","price":3300},
+    {"source":"Bangalore","destination":"Goa","airline":"Vistara","departure":"16:15","arrival":"17:40","duration":"1h 25m","price":4500},
+    {"source":"Bangalore","destination":"Goa","airline":"SpiceJet","departure":"20:00","arrival":"21:35","duration":"1h 35m","price":3100}
+]

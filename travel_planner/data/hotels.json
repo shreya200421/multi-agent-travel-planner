@@ -1,0 +1,118 @@
+[
+    {
+        "city": "Goa",
+        "hotel_name": "Taj Resort",
+        "price_per_night": 8500,
+        "rating": 4.8
+    },
+    {
+        "city": "Goa",
+        "hotel_name": "Novotel Goa",
+        "price_per_night": 6500,
+        "rating": 4.5
+    },
+    {
+        "city": "Goa",
+        "hotel_name": "Radisson Blu",
+        "price_per_night": 7000,
+        "rating": 4.6
+    },
+    {
+        "city": "Goa",
+        "hotel_name": "Treebo Beach Stay",
+        "price_per_night": 2500,
+        "rating": 4.1
+    },
+    {
+        "city": "Goa",
+        "hotel_name": "FabHotel Calangute",
+        "price_per_night": 3000,
+        "rating": 4.0
+    },
+
+    {
+        "city": "Delhi",
+        "hotel_name": "ITC Maurya",
+        "price_per_night": 9000,
+        "rating": 4.8
+    },
+    {
+        "city": "Delhi",
+        "hotel_name": "The Leela Palace",
+        "price_per_night": 12000,
+        "rating": 4.9
+    },
+    {
+        "city": "Delhi",
+        "hotel_name": "Taj Palace",
+        "price_per_night": 9500,
+        "rating": 4.8
+    },
+    {
+        "city": "Delhi",
+        "hotel_name": "Hyatt Regency",
+        "price_per_night": 7000,
+        "rating": 4.5
+    },
+    {
+        "city": "Delhi",
+        "hotel_name": "Holiday Inn",
+        "price_per_night": 5500,
+        "rating": 4.3
+    },
+    {
+        "city": "Delhi",
+        "hotel_name": "Bloomrooms",
+        "price_per_night": 2800,
+        "rating": 4.1
+    },
+    {
+        "city": "Delhi",
+        "hotel_name": "FabHotel Connaught Place",
+        "price_per_night": 2200,
+        "rating": 4.0
+    },
+
+    {
+        "city": "Mumbai",
+        "hotel_name": "The Taj Mahal Palace",
+        "price_per_night": 14000,
+        "rating": 4.9
+    },
+    {
+        "city": "Mumbai",
+        "hotel_name": "The Oberoi Mumbai",
+        "price_per_night": 13000,
+        "rating": 4.9
+    },
+    {
+        "city": "Mumbai",
+        "hotel_name": "Trident Nariman Point",
+        "price_per_night": 9000,
+        "rating": 4.7
+    },
+    {
+        "city": "Mumbai",
+        "hotel_name": "The Orchid",
+        "price_per_night": 6000,
+        "rating": 4.4
+    },
+    {
+        "city": "Mumbai",
+        "hotel_name": "Lemon Tree Premier",
+        "price_per_night": 5000,
+        "rating": 4.3
+    },
+    {
+        "city": "Mumbai",
+        "hotel_name": "Ginger Mumbai",
+        "price_per_night": 3200,
+        "rating": 4.1
+    },
+    {
+        "city": "Mumbai",
+        "hotel_name": "FabHotel Andheri",
+        "price_per_night": 2500,
+        "rating": 4.0
+    }
+]
